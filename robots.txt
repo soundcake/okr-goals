@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soundcake.github.io/okr-goals/sitemap.xml

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OKR Goals for Jira: import your OKRs, link the work, see progress live</title>
+<meta name="description" content="OKR software that runs on Atlassian. Import OKRs from Excel or CSV, link key results to Jira work and see which goals are on track. Free for up to 10 people.">
+<link rel="canonical" href="https://soundcake.github.io/okr-goals/">
+<meta property="og:title" content="OKR Goals for Jira: import your OKRs, link the work, see progress live">
+<meta property="og:description" content="OKR software that runs on Atlassian. Import OKRs from Excel or CSV, link key results to Jira work and see which goals are on track. Free for up to 10 people.">
+<meta property="og:image" content="https://soundcake.github.io/okr-goals/img/share.png">
+<meta property="og:url" content="https://soundcake.github.io/okr-goals/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b4f04b">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/brico.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body style="--top:#b4f04b">
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#12351F"/><path d="M7.5 40.5V35.6a2.6 2.6 0 012.6-2.6h7.9v-3.4a2.6 2.6 0 012.6-2.6h7.9v-3.4a2.6 2.6 0 012.6-2.6h6.8a2.6 2.6 0 012.6 2.6v14.3a2.6 2.6 0 01-2.6 2.6z" fill="#B4F04B"/><path d="M34.5 22V6.6" stroke="#B4F04B" stroke-width="3" stroke-linecap="round"/><path d="M33.3 6.2L20.3 10.7l13 4.6z" fill="#B4F04B" stroke="#B4F04B" stroke-width="1.7" stroke-linejoin="round"/></svg>OKR Goals</a>
+<nav aria-label="Main"><a href="./#play">Live demo</a><a href="./#price">Price</a><a href="guide.html">Guide</a><a href="support.html">Support</a></nav>
+<a class="btn small" href="https://marketplace.atlassian.com/vendors/144035164/limevibe-limited">Get it for Jira</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="say">
+    <h1>Your OKRs, alive in Jira.</h1>
+    <p>Drop in the spreadsheet you already have. Link goals to the work. Then watch the numbers move without anybody typing them.</p>
+    <div class="acts"><a class="btn" href="https://marketplace.atlassian.com/vendors/144035164/limevibe-limited">Start free</a><a class="btn line" href="#play">Try the live demo</a></div>
+    <small>Free for up to 10 people. Runs on Atlassian.</small>
+  </div>
+</div>
+<div class="climb" aria-hidden="true">
+  <div class="step" style="--h:36%;--t:.05s"><b>35%</b><div class="pic" style="background-image:url(img/p-black.webp);background-position:32% 0"></div></div>
+  <div class="step" style="--h:51%;--t:.2s"><b>60%</b><div class="pic" style="background-image:url(img/p-red.webp);background-position:52% 0"></div></div>
+  <div class="step" style="--h:66%;--t:.35s"><b>85%</b><div class="pic" style="background-image:url(img/p-rust.webp);background-position:46% 0"></div></div>
+  <div class="step" style="--h:81%;--t:.5s"><svg class="flag" viewBox="0 0 82 78"><path d="M76 78V6" stroke="#12351f" stroke-width="9" stroke-linecap="round"/><path d="M72 5L10 24l62 20z" fill="#12351f" stroke="#12351f" stroke-width="8" stroke-linejoin="round"/></svg><div class="pic" style="background-image:url(img/p-desk.webp);background-position:30% 0"></div></div>
+</div>
+</section>
+
+<section class="play" id="play"><div class="wrap">
+  <h2>Go on, play with it.</h2>
+  <p>This is the real app, running in your browser. Check in, move goals around, or drop your own OKR spreadsheet on it and see your company in there.</p>
+  <div class="stage" id="stage"><span class="wait">Opening OKR Goals</span><div class="note" id="note" role="status"></div></div>
+</div></section>
+
+<section class="band" style="--bg:#ffd84a"><div class="wrap">
+  <div class="say">
+    <h2>Spreadsheet in. Live OKRs out.</h2>
+    <p>Excel, CSV or cells copied from Google Sheets. Merged cells, odd headings, KR1 to KR5 side by side: it reads them all, finds the owners in Jira and shows you the result before anything is saved.</p>
+    <a class="more" href="import.html">How the import works</a>
+  </div>
+  <div class="scene" role="img" aria-label="Three colleagues smiling above a spreadsheet that turns into a list of goals">
+    <div class="ph" style="right:0;top:0;width:86%;height:62%;background-image:url(img/w-women.webp);background-position:88% 24%"></div>
+    <div class="ui" style="left:0;bottom:0;width:66%;height:38%"><img src="img/ui-import-table.webp" alt="" style="width:168%;max-width:none"></div>
+    <div class="ui" style="left:42%;top:44%;width:58%"><img src="img/ui-rows.webp" alt=""></div>
+  </div>
+</div></section>
+
+<section class="band flip" style="--bg:#fff"><div class="wrap">
+  <div class="say">
+    <h2>Close the work. Move the goal.</h2>
+    <p>Point a key result at a few issues, a whole epic or any JQL filter. Somebody finishes a story on Tuesday, and the company objective already knows.</p>
+    <a class="more" href="jira-progress.html">How progress adds up</a>
+  </div>
+  <div class="scene" role="img" aria-label="Two colleagues laughing behind a goal that is 75 percent done, fed by Jira work">
+    <div class="ph" style="left:0;top:0;width:92%;height:82%;background-image:url(img/w-brown.webp);background-position:20% 0"></div>
+    <div class="ui" style="left:4%;bottom:0;width:56%;padding:10px 20px 8px"><img src="img/ui-issues.webp" alt=""></div>
+    <div class="ui" style="right:0;top:45%;width:68%;padding:14px 0 6px"><img src="img/ui-goalhead2.webp" alt=""></div>
+  </div>
+</div></section>
+
+<section class="band" style="--bg:#bfe0ff"><div class="wrap">
+  <div class="say">
+    <h2>Spot the slip before the meeting.</h2>
+    <p>Every goal is measured against today's pace, so amber shows up in week three, not week twelve. And the owner's own words sit right next to the number.</p>
+    <a class="more" href="measuring.html">How status works</a>
+  </div>
+  <div class="scene" role="img" aria-label="A team in a good mood above a dashboard of goals that need attention">
+    <div class="ph" style="right:0;top:0;width:88%;height:64%;background-image:url(img/w-hijab.webp);background-position:50% 14%"></div>
+    <div class="ui" style="left:0;bottom:2%;width:52%"><img src="img/ui-ring.webp" alt=""></div>
+    <div class="ui" style="left:36%;top:43%;width:64%"><img src="img/ui-attn.webp" alt=""></div>
+  </div>
+</div></section>
+
+<section class="band flip" style="--bg:#ff9d7a"><div class="wrap">
+  <div class="say">
+    <h2>Check in. Done in a minute.</h2>
+    <p>A fresh number, how sure you are, one line of context. Jira emails whoever is due on the day you pick, and the button lands on exactly the right screen.</p>
+    <a class="more" href="check-ins.html">Set your rhythm</a>
+  </div>
+  <div class="scene" role="img" aria-label="A woman laughing next to the check-in screen">
+    <div class="ph" style="left:0;top:0;width:52%;height:84%;background-image:url(img/p-laugh.webp);background-position:50% 20%"></div>
+    <div class="ui" style="right:0;bottom:0;width:72%"><img src="img/ui-s-check.webp" alt=""></div>
+  </div>
+</div></section>
+
+<section class="box"><div class="wrap">
+  <h2>One set of goals. Every way to look at it.</h2>
+  <div class="two">
+    <figure><div class="ui"><img src="img/ui-map.webp" alt="Goals drawn as a map, company objectives on the left and team objectives on the right" loading="lazy"></div><figcaption><b>The map.</b> See which team goals hold up which company goals.</figcaption></figure>
+    <figure><div class="ui"><img src="img/ui-timeline.webp" alt="Goals drawn as bars on a timeline with a line for today" loading="lazy"></div><figcaption><b>The timeline.</b> Who is ahead of today's line, and who is chasing it.</figcaption></figure>
+    <figure><div class="ui"><img src="img/ui-s-dash.webp" alt="Dashboard with overall progress, a trend line and goals that need attention" loading="lazy"></div><figcaption><b>The dashboard.</b> Press Present and it fills the big screen on Monday.</figcaption></figure>
+    <figure><div class="ui"><img src="img/ui-s-goals.webp" alt="All goals in one tree with progress, status and owner" loading="lazy"></div><figcaption><b>The tree.</b> Company, team and personal goals, two thousand of them if you like.</figcaption></figure>
+  </div>
+  <ul class="rest">
+    <li><b>Confluence and dashboards</b>Live goals on any page or Jira dashboard.</li>
+    <li><b>Ten template sets</b>From sales to security, ready to edit.</li>
+    <li><b>Weights</b>Make the big key result count for more.</li>
+    <li><b>KPIs</b>Keep a number above or below a line.</li>
+    <li><b>Private goals</b>Only the people you choose can see them.</li>
+    <li><b>Your calendar</b>Quarters, halves, years or any dates.</li>
+    <li><b>Story points</b>Count points instead of items.</li>
+    <li><b>Excel, CSV and PDF</b>A tidy copy whenever you want one.</li>
+    <li><b>Undo</b>Imports, check-ins and deletes come back in one click.</li>
+  </ul>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+  <div class="say">
+    <h2>A dollar a person. Less as you grow.</h2>
+    <p>Free for up to 10 people, for as long as you like. Bigger teams get a free trial first, then pay through Atlassian on the bill they already have. Pay yearly and two months are on us.</p>
+  </div>
+  <div class="calc">
+    <label for="people">People in your Jira <output id="count" for="people">100</output></label>
+    <input id="people" type="range" min="0" max="100" value="38" aria-describedby="sum">
+    <div class="sum" id="sum"><strong id="total">$100</strong><span>a month</span></div>
+    <p class="each" id="each">$1.00 a person</p>
+    <a class="btn" href="https://marketplace.atlassian.com/vendors/144035164/limevibe-limited">Start free</a>
+  </div>
+</div></section>
+
+<section class="ask"><div class="wrap">
+  <h2>Good questions</h2>
+  <div>
+    <details open><summary>What kind of spreadsheet can I import?</summary><p>Yours. One row per key result, objectives in bold with key results underneath, a tool export with parent IDs, or a plain list pasted from a document. You see every column and every goal before you press Import, and one click takes it all back out.</p></details>
+    <details><summary>How quickly does progress follow Jira?</summary><p>When work changes status, the goals it counts towards follow on their own, usually within a minute or two. The numbers also refresh whenever you open the app and once an hour in between.</p></details>
+    <details><summary>Where does our data live?</summary><p>On Atlassian, inside your own site. OKR Goals has no servers of its own and sends nothing anywhere else. <a href="security.html">More about security</a>.</p></details>
+    <details><summary>Can some goals stay private?</summary><p>Yes. Mark an objective as private and pick who can open it. It stays out of dashboards, pages, exports and everybody else's search.</p></details>
+    <details><summary>Who can change goals?</summary><p>Everyone, or only the groups and people you choose. You can also keep company objectives for OKR admins, and owners can always check in on their own goals.</p></details>
+    <details><summary>Can we leave with our data?</summary><p>Any time. Excel, CSV and PDF are one click, and exports keep working even after a subscription ends.</p></details>
+  </div>
+</div></section>
+
+<section class="last"><div class="ph" aria-hidden="true"></div><div class="wrap"><div class="say"><h2>Your next goal meeting just got shorter.</h2><a class="btn lime" href="https://marketplace.atlassian.com/vendors/144035164/limevibe-limited">Get OKR Goals for Jira</a></div></div></section>
+
+<script>
+(() => {
+  const stage = document.getElementById('stage');
+  const note = document.getElementById('note');
+  let timer;
+  const open = () => {
+    if (stage.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.title = 'OKR Goals live demo';
+    f.src = 'demo/home.html';
+    f.allow = 'fullscreen; clipboard-write';
+    f.addEventListener('load', () => {
+      stage.querySelector('.wait').remove();
+      f.contentWindow.addEventListener('demo:open', (e) => {
+        note.textContent = e.detail;
+        note.classList.add('on');
+        clearTimeout(timer);
+        timer = setTimeout(() => note.classList.remove('on'), 2600);
+      });
+    });
+    stage.prepend(f);
+  };
+  new IntersectionObserver((e, o) => { if (e.some((x) => x.isIntersecting)) { o.disconnect(); open(); } }, { rootMargin: '300px' }).observe(stage);
+
+  const TIERS = [[100, 1], [250, .75], [1000, .4], [5000, .25], [Infinity, .1]];
+  const STOPS = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000];
+  const range = document.getElementById('people');
+  const people = (v) => {
+    const at = (v / 100) * (STOPS.length - 1);
+    const i = Math.min(STOPS.length - 2, Math.floor(at));
+    const n = STOPS[i] + (STOPS[i + 1] - STOPS[i]) * (at - i);
+    const step = n < 100 ? 5 : n < 1000 ? 10 : 100;
+    return Math.round(n / step) * step;
+  };
+  const draw = () => {
+    const n = people(+range.value);
+    let sum = 0;
+    let from = 0;
+    if (n > 10) for (const [to, rate] of TIERS) { sum += Math.max(0, Math.min(n, to) - from) * rate; from = to; if (n <= to) break; }
+    document.getElementById('count').textContent = n.toLocaleString('en-US');
+    document.getElementById('total').textContent = n <= 10 ? 'Free' : '$' + sum.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: sum % 1 ? 2 : 0 });
+    document.querySelector('#sum span').textContent = n <= 10 ? 'for good' : 'a month';
+    document.getElementById('each').textContent = n <= 10 ? 'Every feature included' : '$' + (sum / n).toFixed(2) + ' a person, every feature included';
+    range.style.setProperty('--at', range.value + '%');
+  };
+  range.addEventListener('input', draw);
+  range.value = 33.4;
+  draw();
+})();
+</script></main>
+<footer><div class="wrap"><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="dpa.html">Data processing</a><a href="licences.html">Licences</a><span>Copyright 2027 LimeVibe Limited</span></div></footer>
+</body>
+</html>

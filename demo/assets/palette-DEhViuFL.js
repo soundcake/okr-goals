@@ -1,0 +1,1 @@
+var e=[`#2F6BFF`,`#F2724B`,`#12A594`,`#8B5CF6`,`#E0A100`,`#E5488B`,`#3E9B2F`,`#0EA5C6`,`#B5651D`,`#64748B`],t=t=>{let n=new Map(e.map(e=>[e,0]));for(let e of t)n.has(e)&&n.set(e,n.get(e)+1);return[...n.entries()].sort((e,t)=>e[1]-t[1])[0][0]};export{t as n,e as t};
