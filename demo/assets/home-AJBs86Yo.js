@@ -1,0 +1,1 @@
+import{Rt as e,in as r,tn as n}from"./ui-rgq32TrW.js";import{t}from"./App-DNuxkO0w.js";n(),r(e(t,{}),document.getElementById(`root`));
