@@ -1,1 +1,0 @@
-import{It as e,Nt as r,gt as n}from"./ui-BSw2w-XB.js";import{t}from"./App-CyDWcJqh.js";r(),e(n(t,{}),document.getElementById(`root`));
